@@ -1,0 +1,6 @@
+# robots.txt for ImperPro
+User-agent: *
+Allow: /
+
+# Mappa del sito
+Sitemap: https://www.imperpro.it/sitemap.xml

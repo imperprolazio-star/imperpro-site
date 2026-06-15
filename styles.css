@@ -616,6 +616,334 @@ p { color: var(--text-secondary); }
     margin-bottom: 1rem;
 }
 
+/* -------------------------------------------------------------
+   Nanotecnologie — Manti Ceramic Section Styles
+   ------------------------------------------------------------- */
+.nano-section {
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle at 20% 30%, rgba(139, 92, 246, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(6, 182, 212, 0.06) 0%, transparent 40%),
+                var(--bg-primary);
+    border-top: 1px solid rgba(139, 92, 246, 0.1);
+    border-bottom: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.nano-section::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    right: -200px;
+    width: 500px;
+    height: 500px;
+    background: conic-gradient(from 180deg, rgba(139, 92, 246, 0.06), rgba(6, 182, 212, 0.04), rgba(139, 92, 246, 0.06));
+    border-radius: 50%;
+    filter: blur(100px);
+    animation: nano-glow-rotate 25s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes nano-glow-rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Nano Badge Override - Purple Accent */
+.nano-section .badge {
+    background: rgba(139, 92, 246, 0.12);
+    color: #a78bfa;
+    border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+/* Nano Grid Layout */
+.nano-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 5rem;
+    align-items: center;
+    margin-bottom: 4rem;
+}
+
+/* Nano Visual (Image Side) */
+.nano-visual {
+    position: relative;
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    aspect-ratio: 4/3;
+    border: 1px solid rgba(139, 92, 246, 0.15);
+    box-shadow: 0 20px 60px rgba(139, 92, 246, 0.1);
+}
+
+.nano-visual::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), transparent 60%);
+    pointer-events: none;
+}
+
+.nano-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition-slow);
+}
+
+.nano-visual:hover .nano-img {
+    transform: scale(1.05);
+}
+
+.nano-visual-badge {
+    position: absolute;
+    top: 1.5rem;
+    left: 1.5rem;
+    background: rgba(12, 11, 10, 0.85);
+    border: 1px solid #a78bfa;
+    color: #a78bfa;
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    backdrop-filter: blur(8px);
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nano-visual-badge svg {
+    flex-shrink: 0;
+}
+
+/* Nano Content (Text Side) */
+.nano-content h2 {
+    margin-bottom: 1rem;
+}
+
+.nano-content > p {
+    font-size: 1.05rem;
+    margin-bottom: 2rem;
+    line-height: 1.7;
+}
+
+.nano-highlight {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: rgba(139, 92, 246, 0.06);
+    border: 1px solid rgba(139, 92, 246, 0.12);
+    border-radius: var(--border-radius-sm);
+    padding: 1rem 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.nano-highlight-icon {
+    background: rgba(139, 92, 246, 0.15);
+    color: #a78bfa;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.nano-highlight p {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.nano-highlight strong {
+    color: #c4b5fd;
+}
+
+/* Nano Feature List */
+.nano-features-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-bottom: 2.5rem;
+}
+
+.nano-feature-item {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.nano-feature-check {
+    background: rgba(139, 92, 246, 0.1);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+    transition: var(--transition-fast);
+}
+
+.nano-feature-item:hover .nano-feature-check {
+    background: rgba(139, 92, 246, 0.2);
+    border-color: #a78bfa;
+    transform: scale(1.1);
+}
+
+.nano-feature-text h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.2rem;
+}
+
+.nano-feature-text p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+/* Nano CTA Button - Purple Gradient */
+.btn-nano {
+    background: linear-gradient(135deg, #8b5cf6 0%, #06b6d4 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 20px rgba(139, 92, 246, 0.3);
+    font-weight: 700;
+}
+
+.btn-nano:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 30px rgba(139, 92, 246, 0.5);
+    filter: brightness(1.1);
+}
+
+/* Nano Feature Cards Grid */
+.nano-cards-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.nano-cards-header h3 {
+    font-size: clamp(1.4rem, 3vw, 1.8rem);
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.nano-cards-header p {
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+.nano-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.nano-card {
+    background: rgba(23, 20, 18, 0.6);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    border-radius: var(--border-radius-md);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+}
+
+.nano-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: var(--transition-normal);
+}
+
+.nano-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(139, 92, 246, 0.3);
+    box-shadow: 0 15px 40px rgba(139, 92, 246, 0.12);
+    background: rgba(23, 20, 18, 0.85);
+}
+
+.nano-card:hover::before {
+    transform: scaleX(1);
+}
+
+.nano-card-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 1.2rem auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    background: rgba(139, 92, 246, 0.1);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    color: #a78bfa;
+    transition: var(--transition-normal);
+}
+
+.nano-card:hover .nano-card-icon {
+    background: rgba(139, 92, 246, 0.2);
+    border-color: #a78bfa;
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.15);
+}
+
+.nano-card h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+    color: var(--text-primary);
+}
+
+.nano-card p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+/* Nano Responsive */
+@media (max-width: 1024px) {
+    .nano-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .nano-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .nano-cards-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .nano-card {
+        padding: 1.5rem 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nano-cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 .service-link span {
     transition: var(--transition-fast);
 }

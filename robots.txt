@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Mappa del sito
-Sitemap: https://www.imperpro.it/sitemap.xml
+Sitemap: https://airless-imperpro-site.netlify.app/sitemap.xml
